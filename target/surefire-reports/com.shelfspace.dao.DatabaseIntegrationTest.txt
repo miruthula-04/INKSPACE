@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.shelfspace.dao.DatabaseIntegrationTest
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.047 s -- in com.shelfspace.dao.DatabaseIntegrationTest

@@ -1,0 +1,13 @@
+com\shelfspace\dao\DatabaseIntegrationTest.class
+com\shelfspace\util\PasswordUtilTest.class
+com\shelfspace\service\BookServiceTest$MockCategoryDao.class
+com\shelfspace\service\MemberServiceTest.class
+com\shelfspace\service\BookServiceTest$MockAuditDao.class
+com\shelfspace\service\LendingServiceTest$MockLoanDao.class
+com\shelfspace\util\ValidationUtilTest.class
+com\shelfspace\service\MemberServiceTest$MockMemberDao.class
+com\shelfspace\service\MemberServiceTest$MockLoanDao.class
+com\shelfspace\service\LendingServiceTest.class
+com\shelfspace\service\BookServiceTest$MockBookDao.class
+com\shelfspace\service\BookServiceTest.class
+com\shelfspace\service\MemberServiceTest$MockAuditDao.class
